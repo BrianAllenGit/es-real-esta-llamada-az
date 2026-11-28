@@ -1,0 +1,20 @@
+# ¿Es real? · Arizona (Is this call or ad real?)
+
+> A free, ad-free, zero-tracking one-page tool in Spanish and English for people in Arizona. It helps spot fake addiction treatment helplines (paid ads and numbers that may not belong to a real provider) and fake calls demanding electronic payment for jail bond. It points to official numbers and pages (linked, not copied). It gives general information, not medical or legal advice. Checked on 2026-11-28.
+
+## What it is
+- Treatment seekers: 4 steps from the FTC alert (do not trust the first results, do not assume a number in search results is real, type the official address yourself), the SAMHSA National Helpline 800-662-4357 (TTY 800-487-4889, free, confidential, 24/7, English and Spanish), FindTreatment.gov, 988. Three questions to ask any helpline (our own, not an official list).
+- Families of someone arrested: KJZZ (2026-01-14) reports callers demanding electronic payment for bond; a Maricopa County Superior Court administrator is quoted: "bond payments are set in court and must be made in person." Maricopa County Sheriff's Office page for families: bond and fine room at the Fourth Avenue Jail, accepted payment types, SIMS 602-876-0322. Report scams at ReportFraud.ftc.gov.
+
+## Key links
+- Page: https://brianallengit.github.io/es-real-esta-llamada-az/
+- English view: https://brianallengit.github.io/es-real-esta-llamada-az/?lang=en
+
+## Sources
+- FTC: https://consumer.ftc.gov/consumer-alerts/2025/06/seeking-treatment-addiction-some-things-know-you-search
+- SAMHSA National Helpline: https://www.samhsa.gov/find-help/helplines/national-helpline
+- FindTreatment.gov: https://findtreatment.gov/
+- 988 Lifeline: https://988lifeline.org/
+- KJZZ: https://www.kjzz.org/kjzz-news/2026-01-14/new-scam-is-targeting-family-members-of-people-arrested-to-ask-for-bond-payment
+- Maricopa County Sheriff's Office, Information for Families: https://www.mcso.org/InmateInfo/InformationforFamilies
+- ReportFraud.ftc.gov: https://reportfraud.ftc.gov/
