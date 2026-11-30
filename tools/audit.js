@@ -58,7 +58,7 @@ const server = http.createServer((req, res) => {
     const a = await page.evaluate(() => [document.documentElement.lang, location.search, document.title, getComputedStyle(document.querySelector('.wrap.es')).display]);
     await page.click('#lang-es');
     const b = await page.evaluate(() => [document.documentElement.lang, location.search]);
-    const ok = a.join('|') === 'en|?lang=en|Is this call or ad real? Treatment help and bond scams in Arizona|none' && b.join('|') === 'es|'; if (!ok) fail++;
+    const ok = a.join('|') === 'en|?lang=en|Is this call or ad real? Treatment and bond scams in AZ|none' && b.join('|') === 'es|'; if (!ok) fail++;
     log(`language toggle: ${ok ? 'OK' : 'FAIL'} ${JSON.stringify(a)} ${JSON.stringify(b)}`);
     await ctx.close();
   }

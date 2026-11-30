@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   // Nothing is stored and nothing is sent. The language choice lives only in the page address (?lang=en).
-  var TITLES = { es: '¿Es real esta llamada o anuncio? Tratamiento y fianza en AZ', en: 'Is this call or ad real? Treatment help and bond scams in Arizona' };
+  var TITLES = { es: '¿Es real esta llamada o anuncio? Tratamiento y fianza en AZ', en: 'Is this call or ad real? Treatment and bond scams in AZ' };
   var DESCS = {
     es: 'Cómo reconocer líneas falsas de ayuda para adicciones y llamadas falsas de fianza en Arizona. Números oficiales y gratis, en español e inglés. Sin rastreo.',
     en: 'How to spot fake addiction treatment helplines and fake bond payment calls in Arizona. Official free numbers, in Spanish and English. No tracking.'
