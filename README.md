@@ -2,7 +2,7 @@
 
 A free, ad-free, zero-tracking, Spanish-first page (Spanish and English). Two jobs: spot fake addiction treatment helplines, and handle a caller who demands bond money after an arrest. Official numbers only, linked and dated. No build step: plain HTML, CSS and one small JS file.
 
-Status: private draft. Planned address once shipped: https://brianallengit.github.io/es-real-esta-llamada-az/
+Status: private draft. Planned address once shipped: https://camino.earth/es-real-esta-llamada-az/
 
 Facts and how each was checked: [docs/SOURCES.md](docs/SOURCES.md). Spanish that needs a native read: [docs/NEEDS-NATIVE-READ.md](docs/NEEDS-NATIVE-READ.md). Check results: [docs/DEFINITION-OF-DONE.md](docs/DEFINITION-OF-DONE.md).
 

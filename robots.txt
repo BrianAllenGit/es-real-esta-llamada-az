@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/es-real-esta-llamada-az/sitemap.xml
+Sitemap: https://camino.earth/es-real-esta-llamada-az/sitemap.xml
