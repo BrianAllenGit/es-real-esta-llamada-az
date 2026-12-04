@@ -7,8 +7,8 @@
 - Families of someone arrested: KJZZ (2026-01-14) reports callers demanding electronic payment for bond; a Maricopa County Superior Court administrator is quoted: "bond payments are set in court and must be made in person." Maricopa County Sheriff's Office page for families: bond and fine room at the Fourth Avenue Jail, accepted payment types, SIMS 602-876-0322. Report scams at ReportFraud.ftc.gov.
 
 ## Key links
-- Page: https://brianallengit.github.io/es-real-esta-llamada-az/
-- English view: https://brianallengit.github.io/es-real-esta-llamada-az/?lang=en
+- Page: https://camino.earth/es-real-esta-llamada-az/
+- English view: https://camino.earth/es-real-esta-llamada-az/?lang=en
 
 ## Sources
 - FTC: https://consumer.ftc.gov/consumer-alerts/2025/06/seeking-treatment-addiction-some-things-know-you-search

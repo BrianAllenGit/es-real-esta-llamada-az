@@ -12,5 +12,5 @@
 | ReportFraud.ftc.gov | https://reportfraud.ftc.gov/ | curl 200 |
 | AHCCCS sober living fraud page | https://azahcccs.gov/soberlivingfraud | curl 200 |
 
-Not verified yet: the link to the sister site https://brianallengit.github.io/verifica-vivienda-sobria-az/ returns 404 until that site is shipped.
+Not verified yet: the link to the sister site https://camino.earth/verifica-vivienda-sobria-az/ returns 404 until that site is shipped.
 Our own words, labeled as ours on the page: the 3 questions to ask a helpline.
